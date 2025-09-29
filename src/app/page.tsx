@@ -8,21 +8,24 @@ import { Faq } from "@/components/Faq";
 import { Cta } from "@/components/Cta";
 
 import { benefitOne, benefitTwo } from "@/components/data";
+import GeofencingAnimation from '@/components/GeofencingAnimation';
+import { BenefitsWithTable } from "@/components/BenefitsWithTable";
+
 export default function Home() {
   return (
     <Container>
       <Hero />
-      <SectionTitle
+      {/* <SectionTitle
         preTitle="Nextly Benefits"
         title=" Why should you use this landing page"
       >
         Nextly is a free landing page & marketing website template for startups
         and indie projects. Its built with Next.js & TailwindCSS. And its
         completely open-source.
-      </SectionTitle>
+      </SectionTitle> */}
 
-      <Benefits data={benefitOne} />
-      <Benefits imgPos="right" data={benefitTwo} />
+      <BenefitsWithTable data={benefitOne} />
+      {/* <Benefits imgPos="right" data={benefitTwo} />
 
       <SectionTitle
         preTitle="Watch a video"
@@ -43,15 +46,14 @@ export default function Home() {
         Use this section to highlight your popular customers.
       </SectionTitle>
 
-      <Testimonials />
+      <Testimonials /> */}
 
       <SectionTitle preTitle="FAQ" title="Frequently Asked Questions">
-        Answer your customers possible questions here, it will increase the
-        conversion rate as well as support or chat requests.
+        
       </SectionTitle>
 
       <Faq />
-      <Cta />
+      {/* <Cta /> */}
     </Container>
   );
 }

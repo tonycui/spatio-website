@@ -5,30 +5,37 @@ import {
   DevicePhoneMobileIcon,
   AdjustmentsHorizontalIcon,
   SunIcon,
+  LockClosedIcon,
+  UsersIcon,
 } from "@heroicons/react/24/solid";
 
 import benefitOneImg from "../../public/img/benefit-one.png";
 import benefitTwoImg from "../../public/img/benefit-two.png";
 
 const benefitOne = {
-  title: "Highlight your benefits",
-  desc: "You can use this space to highlight your first benefit or a feature of your product. It can also contain an image or Illustration like in the example along with some bullet points.",
+  title: "Features",
+  desc: "More performance, less resources, more security, user friendly.",
   image: benefitOneImg,
   bullets: [
     {
-      title: "Understand your customers",
-      desc: "Then explain the first point breifly in one or two lines.",
+      title: "More performance",
+      desc: "Currently the best-performing Geospatial Database & Geofencing Server.",
       icon: <FaceSmileIcon />,
     },
     {
-      title: "Improve acquisition",
-      desc: "Here you can add the next benefit point.",
+      title: "Less resources",
+      desc: "Less CPU, RAM and Storage usage than any other solution.",
       icon: <ChartBarSquareIcon />,
     },
     {
-      title: "Drive customer retention",
-      desc: "This will be your last bullet point in this section.",
-      icon: <CursorArrowRaysIcon />,
+      title: "More security",
+      desc: "Memory safety guaranteed by Rust's type system.",
+      icon: <LockClosedIcon />,
+    },
+    {
+      title: "User friendly",
+      desc: "RESP protocol, fully Redis compatible.",
+      icon: <UsersIcon />,
     },
   ],
 };
